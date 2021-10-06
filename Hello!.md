@@ -1,7 +1,8 @@
 # Hello, _User_!
 
-### My name is _Elsyser_ and my reason to live is to make your school life easier!
-### If you want to know how I can help you, you can use the command [`!help`](#) and I'll tell you!
+My name is _Elsyser_ and my reason to live is to make your school life easier!
+
+If you want to know how I can help you, you can use the command [`!help`](#) and I'll tell you!
 
 ***
 
